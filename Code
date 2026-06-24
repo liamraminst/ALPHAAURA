@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ALPHA'S AURA COURSE 🦅💰✨ by Christoa Athanasiou</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Bungee&family=Russo+One&family=Comic+Neue:wght@700&display=swap');
+
+  :root{
+    --gold: #FFD700;
+    --hotpink: #FF2DA0;
+    --electric: #00F0FF;
+    --deepblack: #0A0A12;
+    --warn-red: #FF0033;
+    --purple: #7B2FFF;
+  }
+
+  *{ box-sizing: border-box; }
+
+  body{
+    margin:0;
+    background: radial-gradient(circle at 50% 0%, #1a0a2e 0%, var(--deepblack) 60%);
+    color: white;
+    font-family: 'Comic Neue', cursive;
+    overflow-x: hidden;
+  }
+
+  .marquee-wrap{
+    background: repeating-linear-gradient(45deg, var(--warn-red), var(--warn-red) 20px, #000 20px, #000 40px);
+    color: white;
+    font-family: 'Bungee', sans-serif;
+    padding: 10px 0;
+    white-space: nowrap;
+    overflow: hidden;
+    border-bottom: 5px solid var(--gold);
+    border-top: 5px solid var(--gold);
+  }
+  .marquee{
+    display: inline-block;
+    animation: scroll 14s linear infinite;
+    font-size: 1.1rem;
+    letter-spacing: 1px;
+  }
+  @keyframes scroll{
+    0%{ transform: translateX(0%); }
+    100%{ transform: translateX(-50%); }
+  }
+
+  .hero{
+    text-align:center;
+    padding: 70px 20px 40px;
+    position: relative;
+  }
+
+  .hero h1{
+    font-family: 'Bungee', sans-serif;
+    font-size: clamp(2.2rem, 8vw, 5rem);
+    margin: 0;
+    background: linear-gradient(90deg, var(--gold), var(--hotpink), var(--electric), var(--gold));
+    background-size: 300% 300%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    animation: shine 3s linear infinite;
+    text-shadow: 0 0 40px rgba(255,215,0,0.4);
+    line-height: 1.1;
+  }
+  @keyframes shine{
+    0%{ background-position: 0% 50%; }
+    100%{ background-position: 300% 50%; }
+  }
+
+  .subtitle{
+    font-family: 'Russo One', sans-serif;
+    font-size: clamp(1rem, 3vw, 1.6rem);
+    color: var(--electric);
+    margin-top: 10px;
+    text-shadow: 0 0 10px var(--electric);
+  }
+
+  .byline{
+    margin-top: 18px;
+    font-size: 1.3rem;
+    color: var(--gold);
+  }
+
+  .pyramid-banner{
+    background: var(--warn-red);
+    border: 6px dashed var(--gold);
+    color: white;
+    font-family: 'Bungee', sans-serif;
+    text-align: center;
+    padding: 20px;
+    margin: 30px auto;
+    max-width: 800px;
+    font-size: clamp(1.1rem, 3vw, 1.8rem);
+    animation: pulse 1.2s infinite;
+    border-radius: 14px;
+    box-shadow: 0 0 50px rgba(255,0,51,0.7);
+  }
+  @keyframes pulse{
+    0%,100%{ transform: scale(1); }
+    50%{ transform: scale(1.03); }
+  }
+
+  .cta-btn{
+    font-family: 'Bungee', sans-serif;
+    font-size: 1.4rem;
+    color: var(--deepblack);
+    background: linear-gradient(90deg, var(--gold), #ffec80);
+    border: 4px solid white;
+    padding: 22px 50px;
+    border-radius: 50px;
+    cursor: pointer;
+    margin-top: 25px;
+    box-shadow: 0 8px 0 #b8860b, 0 0 60px rgba(255,215,0,0.6);
+    transition: transform 0.15s;
+  }
+  .cta-btn:hover{ transform: translateY(-4px) scale(1.05); }
+  .cta-btn:active{ transform: translateY(2px); }
+
+  section{
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 50px 20px;
+  }
+
+  .section-title{
+    font-family: 'Bungee', sans-serif;
+    text-align: center;
+    font-size: clamp(1.6rem, 5vw, 2.6rem);
+    color: var(--hotpink);
+    text-shadow: 0 0 20px var(--hotpink);
+    margin-bottom: 30px;
+  }
+
+  .cards{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px,1fr));
+    gap: 25px;
+  }
+  .card{
+    background: linear-gradient(160deg, #1c0f33, #2a0a3a);
+    border: 3px solid var(--purple);
+    border-radius: 20px;
+    padding: 25px;
+    box-shadow: 0 0 30px rgba(123,47,255,0.5);
+    transition: transform 0.2s;
+  }
+  .card:hover{ transform: translateY(-8px) rotate(-1deg); }
+  .card h3{
+    font-family: 'Russo One', sans-serif;
+    color: var(--gold);
+    font-size: 1.3rem;
+  }
+  .card p{ font-size: 1.05rem; line-height: 1.5; }
+
+  .testimonial{
+    background: rgba(255,255,255,0.05);
+    border-left: 6px solid var(--electric);
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 10px;
+    font-style: italic;
+  }
+  .testimonial b{ color: var(--gold); display:block; margin-top:8px; font-style: normal; }
+
+  .pricing{
+    text-align: center;
+    background: linear-gradient(180deg, #2a0a3a, #1a0a2e);
+    border: 4px solid var(--gold);
+    border-radius: 25px;
+    padding: 40px 20px;
+    box-shadow: 0 0 60px rgba(255,215,0,0.4);
+  }
+  .price{
+    font-family: 'Bungee', sans-serif;
+    font-size: 3.5rem;
+    color: var(--gold);
+    text-shadow: 0 0 30px var(--gold);
+  }
+  .price span{
+    font-size: 1.5rem;
+    text-decoration: line-through;
+    color: #888;
+    display:block;
+  }
+
+  .warn-strip{
+    background: repeating-linear-gradient(135deg, var(--warn-red), var(--warn-red) 15px, black 15px, black 30px);
+    color: white;
+    font-family: 'Bungee', sans-serif;
+    text-align:center;
+    padding: 14px;
+    font-size: clamp(0.9rem, 2.5vw, 1.3rem);
+    border-top: 4px solid var(--gold);
+    border-bottom: 4px solid var(--gold);
+  }
+
+  .faq details{
+    background: rgba(255,255,255,0.05);
+    border: 2px solid var(--purple);
+    border-radius: 12px;
+    margin-bottom: 12px;
+    padding: 14px 18px;
+  }
+  .faq summary{
+    font-family: 'Russo One', sans-serif;
+    color: var(--electric);
+    cursor: pointer;
+    font-size: 1.1rem;
+  }
+  .faq p{ margin-top: 10px; }
+
+  footer{
+    text-align:center;
+    padding: 40px 20px;
+    color: #999;
+    font-size: 0.9rem;
+  }
+
+  .float-emoji{
+    position:absolute;
+    font-size: 2rem;
+    animation: floaty 4s ease-in-out infinite;
+    opacity: 0.8;
+  }
+  @keyframes floaty{
+    0%,100%{ transform: translateY(0) rotate(0deg); }
+    50%{ transform: translateY(-20px) rotate(10deg); }
+  }
+</style>
+</head>
+<body>
+
+<div class="marquee-wrap">
+  <div class="marquee">
+    🚨 THIS IS NOT A PYRAMID SCHEME 🚨 &nbsp;&nbsp;&nbsp; 💰 ALPHA ENERGY ONLY 💰 &nbsp;&nbsp;&nbsp; 🦅 MANIFEST YOUR BAG 🦅 &nbsp;&nbsp;&nbsp; 🚨 THIS IS NOT A PYRAMID SCHEME (SERIOUSLY) 🚨 &nbsp;&nbsp;&nbsp; ✨ AURA = ALPHA × HUSTLE ✨ &nbsp;&nbsp;&nbsp; 🚨 THIS IS NOT A PYRAMID SCHEME 🚨 &nbsp;&nbsp;&nbsp; 💰 ALPHA ENERGY ONLY 💰 &nbsp;&nbsp;&nbsp; 🦅 MANIFEST YOUR BAG 🦅 &nbsp;&nbsp;&nbsp; 🚨 THIS IS NOT A PYRAMID SCHEME (SERIOUSLY) 🚨 &nbsp;&nbsp;&nbsp; ✨ AURA = ALPHA × HUSTLE ✨
+  </div>
+</div>
+
+<div class="hero">
+  <span class="float-emoji" style="left:5%; top:20%;">💎</span>
+  <span class="float-emoji" style="right:8%; top:35%; animation-delay:1s;">📈</span>
+  <span class="float-emoji" style="left:12%; top:60%; animation-delay:2s;">🦅</span>
+  <span class="float-emoji" style="right:15%; top:75%; animation-delay:0.5s;">🔥</span>
+
+  <h1>🦅✨ ALPHA'S AURA COURSE ✨🦅</h1>
+  <div class="subtitle">📈 TRADE LIKE A WOLF. LIVE LIKE A KING. VIBRATE LIKE AN ALPHA. 👑</div>
+  <div class="byline">🧠 by CHRISTOA ATHANASIOU 🧠 — Your Aura Architect & Candlestick Whisperer 🕯️📊</div>
+
+  <div class="pyramid-banner">
+    ⚠️ THIS IS NOT A PYRAMID SCHEME ⚠️<br>
+    🔺 IT IS A CIRCLE OF ABUNDANCE 🔺<br>
+    <span style="font-size:0.8em;">(circles have no levels. you cannot climb a circle. this is geometrically NOT a pyramid 📐)</span>
+  </div>
+
+  <button class="cta-btn" onclick="alert('🚨 WARNING: You are about to UNLOCK your Alpha Aura. There is no going back to Beta life. 🐺💰✨')">
+    🔓 UNLOCK MY ALPHA AURA NOW 🔓
+  </button>
+</div>
+
+<div class="warn-strip">
+  ⚠️ TRADING INVOLVES RISK ⚠️ YOUR AURA INVOLVES EVEN MORE RISK ⚠️ THIS COURSE IS NOT FINANCIAL ADVICE, IT IS VIBE ADVICE ⚠️ NOT. A. PYRAMID. SCHEME. ⚠️
+</div>
+
+<section>
+  <div class="section-title">🐺 WHAT YOU WILL LEARN 🐺</div>
+  <div class="cards">
+    <div class="card">
+      <h3>📊 Module 1: Candlestick Telepathy</h3>
+      <p>Learn to READ the market's MIND 🧠 before it even knows what it's doing. Every green candle is the universe high-fiving you 🙌. Every red candle is just a test of your ALPHA RESOLVE 🦾.</p>
+    </div>
+    <div class="card">
+      <h3>🌅 Module 2: The 4:44am Alpha Wake-Up Protocol</h3>
+      <p>Betas sleep until 7am ⏰😴. Alphas rise at 4:44am 🌅, drink lukewarm lemon water 🍋, and stare into the sun 🌞 (briefly, legally, at your own risk) while affirming "I AM LIQUIDITY" 💧💰.</p>
+    </div>
+    <div class="card">
+      <h3>🦅 Module 3: Manifesting Margin</h3>
+      <p>Your bank account is a MIRROR of your AURA 🪞✨. We'll teach you to manifest margin calls into MARGIN CALLS OF DESTINY 📞💸.</p>
+    </div>
+    <div class="card">
+      <h3>👑 Module 4: Alpha Posture, Alpha Portfolio</h3>
+      <p>Stand like a CEO 🧍‍♂️💼, sit like a CEO 🪑💼, diversify like a CEO 📂💼. Posture is just unrealized P&L 📈.</p>
+    </div>
+    <div class="card">
+      <h3>🔺 Module 5: The Circle of Abundance (NOT a Pyramid)</h3>
+      <p>Invite 3 friends 👨‍👩‍👦 into your Circle of Abundance 🔵 and watch your aura — and ONLY your aura, not commissions, this is NOT a pyramid 🚫🔺 — multiply exponentially ✨📈.</p>
+    </div>
+    <div class="card">
+      <h3>🧘 Module 6: Stop Loss, Start Soul</h3>
+      <p>Set stop losses on trades 📉🛑 AND on negative people 🙅‍♂️🚫. Cut your losers. Both kinds. 💔➡️🗑️</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="section-title">💬 REAL ALPHA TESTIMONIALS 💬</div>
+
+  <div class="testimonial">
+    "I was a Beta. I had a 9-to-5 😴, a savings account 🏦, and DOUBT 😨. Now I have an aura so strong my dog respects me 🐕👑. My portfolio is still down 60% but my VIBES are up 6000%." 
+    <b>— Kevin "Lambo Soon" Petrakis, Module 4 graduate 🦅</b>
+  </div>
+  <div class="testimonial">
+    "Christoa told me the market is a mirror of the soul 🪞. I looked in the mirror. I did not like what I saw. So I bought more crypto 🚀💰." 
+    <b>— Brenda "Diamond Hands" Okonkwo, Circle of Abundance Level 3 🔵</b>
+  </div>
+  <div class="testimonial">
+    "This is 1000% not a pyramid scheme and I would know because I have personally recruited — I mean, lovingly invited — 47 people into my Circle 🔵✨." 
+    <b>— Dimitri "The Aura Whale" Stavros 🐋</b>
+  </div>
+</section>
+
+<section>
+  <div class="section-title">💰 INVEST IN YOUR AURA 💰</div>
+  <div class="pricing">
+    <div class="price"><span>$4,444.44</span>$999 🔥</div>
+    <p style="font-size:1.2rem; margin-top:10px;">⏳ THIS PRICE WILL NEVER GO UP AGAIN (it has gone up 9 times) ⏳</p>
+    <p>✅ Lifetime access to all 6 Modules<br>
+       ✅ Private Telegram group of 14,000 "Alphas" 🦅<br>
+       ✅ Christoa's personal candle-lighting ritual PDF 🕯️📄<br>
+       ✅ One (1) opportunity to join the Circle of Abundance 🔵 (again, NOT a pyramid, circles don't have tops 📐)<br>
+       ✅ 30-day "Aura Back" Guarantee* 🔄</p>
+    <button class="cta-btn" style="margin-top:25px;" onclick="alert('🚨 FINAL WARNING: Clicking this button will permanently elevate your aura. Betas need not click. 🦅💰✨')">
+      💸 SEND ME MY AURA 💸
+    </button>
+    <p style="font-size:0.75rem; color:#888; margin-top:18px;">*"Aura Back" Guarantee refunds aura only, not money. This is not a pyramid scheme. 🔺🚫</p>
+  </div>
+</section>
+
+<section class="faq">
+  <div class="section-title">❓ FREQUENTLY DEMANDED ANSWERS ❓</div>
+  <details>
+    <summary>🚨 Is this a pyramid scheme?</summary>
+    <p>NO. ABSOLUTELY NOT. 🚫🔺 It is a Circle 🔵 of Abundance, and as any geometry teacher will confirm, a circle has no top, no bottom, and no SEC inquiries. We are VERY proud of this distinction. 📐✨</p>
+  </details>
+  <details>
+    <summary>📉 What if I lose money trading?</summary>
+    <p>That's not a loss, that's a DONATION to your future Alpha self 🦅💰. Future You will look back at Past You's losses and say "thank you for the lesson" 🙏✨.</p>
+  </details>
+  <details>
+    <summary>🔵 What is the Circle of Abundance, really?</summary>
+    <p>It's when you invite people 👨‍👩‍👦, and they pay 💸, and a small "Aura Tithe" 🕯️ flows back to your upline — sorry, your "Aura Mentor" 🧘 — and this has NOTHING in common with a pyramid scheme because the shape is, again, a circle. 🔵🚫🔺</p>
+  </details>
+  <details>
+    <summary>🦅 Will this course actually make me money?</summary>
+    <p>This course will make your AURA rich 👑✨. Money is just aura with a SSN 💳. Results vary. Wildly. 📊🎢</p>
+  </details>
+</section>
+
+<div class="warn-strip">
+  🚨 NOT A PYRAMID SCHEME 🚨 NOT FINANCIAL ADVICE 🚨 NOT A GUARANTEE OF PROFIT 🚨 100% GUARANTEE OF VIBES 🚨 PLEASE TRADE RESPONSIBLY 🚨
+</div>
+
+<footer>
+  🦅✨ Alpha's Aura Course™ by Christoa Athanasiou ✨🦅<br>
+  © 2026 Circle of Abundance Holdings (Not a Pyramid) LLC 🔵🚫🔺<br>
+  Past aura does not guarantee future aura. Trading involves risk of loss. Auras involve risk of loss too, somehow. 💫
+</footer>
+
+</body>
+</html>
